@@ -1,0 +1,241 @@
+{
+  "games": [
+    {
+      "id": "1",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "genre": "Action",
+      "platform": "Nintendo Switch",
+      "rating": 5,
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c6/The_Legend_of_Zelda_Breath_of_the_Wild.jpg",
+      "description": "Embark on an epic journey through the vast kingdom of Hyrule. Explore diverse landscapes, solve puzzles, and battle formidable foes. Experience a rich open-world adventure that redefines the Zelda franchise.",
+      "isFavorite": false
+    },
+    {
+      "id": "2",
+      "title": "God of War",
+      "genre": "Adventure",
+      "platform": "PlayStation 4",
+      "rating": 6,
+      "image": "https://i.pinimg.com/736x/32/d0/dd/32d0dd3631c92beb9439fc1edf2a599c.jpg",
+      "description": "Join Kratos and his son Atreus on a journey through Norse mythology. Experience intense combat and a deeply emotional story. Discover the bond between father and son as they face gods and monsters.",
+      "isFavorite": false
+    },
+    {
+      "id": "3",
+      "title": "Red Dead Redemption 2",
+      "genre": "Adventure",
+      "platform": "PlayStation 4, Xbox One, PC",
+      "rating": 10,
+      "image": "https://i.pinimg.com/236x/2d/7a/cd/2d7acdca3698bb3cad9b8021c5068cbd.jpg",
+      "description": "Step into the shoes of Arthur Morgan, an outlaw in a dying era. Experience a richly detailed world filled with dynamic characters and choices. Engage in thrilling gunfights and explore the American frontier.",
+      "isFavorite": false
+    },
+    {
+      "id": "4",
+      "title": "The Witcher 3: Wild Hunt",
+      "genre": "Action",
+      "platform": "PlayStation 4, Xbox One, PC, Nintendo Switch",
+      "rating": 10,
+      "image": "https://i.pinimg.com/736x/5d/5d/a7/5d5da7cf28c1cb00390e6117d2326022.jpg",
+      "description": "Play as Geralt of Rivia, a monster hunter navigating a war-torn world. Engage in deep storytelling with choices that impact the narrative. Explore vast landscapes filled with quests, creatures, and lore.",
+      "isFavorite": false
+    },
+    {
+      "id": "5",
+      "title": "Dark Souls III",
+      "genre": "Action",
+      "platform": "PlayStation 4, Xbox One, PC",
+      "rating": 9,
+      "image": "https://i.pinimg.com/236x/f0/ff/56/f0ff568ec7bbcd3e11991a946ef0a371.jpg",
+      "description": "Face challenging enemies and intricate environments in this dark fantasy world. Master the combat system and uncover the lore through exploration. Prepare for a game that rewards patience and skill.",
+      "isFavorite": false
+    },
+    {
+      "id": "6",
+      "title": "Overwatch",
+      "genre": "Adventure",
+      "platform": "PlayStation 4, Xbox One, PC, Nintendo Switch",
+      "rating": 9,
+      "image": "https://i.pinimg.com/236x/7a/75/7a/7a757a4e272afb3e79568a48d9299bb3.jpg",
+      "description": "Join a diverse cast of heroes in team-based multiplayer battles. Use unique abilities and strategies to secure victory. Experience a vibrant world filled with lore and character backstories.",
+      "isFavorite": false
+    },
+    {
+      "id": "7",
+      "title": "Fortnite",
+      "genre": "Sport",
+      "platform": "PlayStation 4, Xbox One, PC, Nintendo Switch, Mobile",
+      "rating": 9,
+      "image": "https://i.pinimg.com/236x/db/ad/f4/dbadf41bd5d2472774446b658ad8fa8c.jpg",
+      "description": "Drop into a colorful world and battle against 99 other players. Build structures and outsmart opponents to be the last one standing. Enjoy constant updates and events that keep the gameplay fresh.",
+      "isFavorite": false
+    },
+    {
+      "id": "8",
+      "title": "Minecraft",
+      "genre": "Kids",
+      "platform": "PlayStation 4, Xbox One, PC, Nintendo Switch, Mobile",
+      "rating": 10,
+      "image": "https://i.pinimg.com/236x/5f/c1/20/5fc1205b1a8f1826b6105c31c4d3a901.jpg",
+      "description": "Unleash your creativity in a blocky world where the only limit is your imagination. Gather resources, craft tools, and build anything from simple shelters to intricate cities. Explore vast landscapes, fight off monsters, and play with friends in a multitude of game modes.",
+      "isFavorite": false
+    },
+    {
+      "id": "9",
+      "title": "Doom Eternal",
+      "genre": "Adventure",
+      "platform": "PlayStation 4, Xbox One, PC",
+      "rating": 9,
+      "image": "https://i.pinimg.com/236x/d4/a3/6e/d4a36e9d79a47e4d1a0b25fbe04efd09.jpg",
+      "description": "Experience a gripping narrative in a post-apocalyptic world filled with danger and moral dilemmas. Follow Ellie on her quest for revenge as she navigates through hostile environments and encounters complex characters. The game combines intense action with deep emotional storytelling.",
+      "isFavorite": false
+    },
+    {
+      "id": "10",
+      "title": "Apex Legends",
+      "genre": "Sport",
+      "platform": "PlayStation 4, Xbox One, PC",
+      "rating": 9,
+      "image": "https://i.pinimg.com/236x/c2/43/98/c243989ae440b3fdd19c87fdb68ec6d2.jpg",
+      "description": "Create your dream island getaway in this charming life simulation game. Customize your home, interact with adorable animal villagers, and engage in various activities like fishing and gardening. Enjoy a relaxing experience that evolves with the seasons and special events.",
+      "isFavorite": false
+    },
+    {
+      "id": "11",
+      "title": "Hollow Knight",
+      "genre": "Kids",
+      "platform": "PlayStation 4, Xbox One, PC, Nintendo Switch",
+      "rating": 9,
+      "image": "https://i.pinimg.com/236x/01/15/18/01151814cdbf9c495b64075e42b8035f.jpg",
+      "description": "Dive into the neon-lit streets of Night City, a sprawling open world filled with danger and intrigue. As V, a customizable mercenary, navigate a complex narrative filled with choices that impact your journey. Experience fast-paced combat, hacking, and a richly detailed environment.",
+      "isFavorite": false
+    },
+    {
+      "id": "12",
+      "title": "Celeste",
+      "genre": "Sport",
+      "platform": "PlayStation 4, Xbox One, PC, Nintendo Switch",
+      "rating": 10,
+      "image": "https://i.pinimg.com/236x/99/1e/c3/991ec380489792e40377dd0464093373.jpg",
+      "description": "Escape the Underworld in this critically acclaimed rogue-like dungeon crawler. Play as Zagreus, the son of Hades, as you battle through procedurally generated levels. With every run, uncover new abilities and story elements, and meet a cast of intriguing characters from Greek mythology.",
+      "isFavorite": false
+    },
+    {
+      "id": "13",
+      "title": "Ghost of Tsushima",
+      "genre": "Sport",
+      "platform": "PlayStation 4",
+      "rating": 10,
+      "image": "https://i.pinimg.com/236x/f0/ff/56/f0ff568ec7bbcd3e11991a946ef0a371.jpg",
+      "description": "Step into the shoes of Jin Sakai, a samurai warrior fighting to protect his homeland during the Mongol invasion. Experience breathtaking landscapes and intense combat as you navigate a world filled with honor, betrayal, and the struggle between tradition and change.",
+      "isFavorite": false
+    },
+    {
+      "id": "14",
+      "title": "Persona 5 Royal",
+      "genre": "Kids",
+      "platform": "PlayStation 4",
+      "rating": 10,
+      "image": "https://i.pinimg.com/236x/11/e7/f0/11e7f0ab08d5521d0773990f0472705a.jpg",
+      "description": "Join the Phantom Thieves in this stylish JRPG that blends dungeon crawling with social simulation. Balance your daily life as a high school student while battling supernatural foes in a vibrant, alternate reality. Uncover deep narratives and develop meaningful relationships with your friends.",
+      "isFavorite": false
+    },
+    {
+      "id": "15",
+      "title": "Final Fantasy VII Remake",
+      "genre": "Kids",
+      "platform": "PlayStation 4",
+      "rating": 10,
+      "image": "https://i.pinimg.com/236x/5d/03/f8/5d03f8403e266286f3113b1ce820c7e6.jpg",
+      "description": "Immerse yourself in a beautifully crafted world of feudal Japan as you play as a lone shinobi on a mission to rescue your kidnapped lord. Master precise combat mechanics and stealth tactics in a challenging environment filled with deadly enemies and intricate level design.",
+      "isFavorite": false
+    },
+    {
+      "id": "16",
+      "title": "Resident Evil 2",
+      "genre": "Action",
+      "platform": "PlayStation 4, Xbox One, PC",
+      "rating": 10,
+      "image": "https://i.pinimg.com/236x/7a/bd/85/7abd859f0f71d81b4c227a399dea8aea.jpg",
+      "description": "Embark on a Viking adventure as Eivor, a fierce warrior seeking glory and a new home in England. Engage in brutal combat, build your settlement, and forge alliances in a rich open-world filled with historical intrigue and mythical elements.",
+      "isFavorite": false
+    },
+    {
+      "id": "17",
+      "title": "Sekiro: Shadows Die Twice",
+      "genre": "Kids",
+      "platform": "PlayStation 4, Xbox One, PC",
+      "rating": 10,
+      "image": "https://i.pinimg.com/236x/ec/10/bd/ec10bd5babba8e0d5b38206ca93bb31e.jpg",
+      "description": "Experience the reimagining of a classic RPG in stunning detail. Follow Cloud Strife as he joins the eco-terrorist group AVALANCHE to fight against the corrupt Shinra Corporation. Explore Midgar's vibrant environments and engage in real-time combat with a rich narrative.",
+      "isFavorite": false
+    },
+    {
+      "id": "18",
+      "title": "Control",
+      "genre": "Action",
+      "platform": "PlayStation 4, Xbox One, PC",
+      "rating": 9,
+      "image": "https://i.pinimg.com/236x/a2/d8/4e/a2d84e58746b7481fedaac209e27d607.jpg",
+      "description": "Step into the shoes of Jin Sakai, a samurai warrior fighting to protect his homeland during the Mongol invasion. Experience breathtaking landscapes and intense combat as you navigate a world filled with honor, betrayal, and the struggle between tradition and change.",
+      "isFavorite": false
+    },
+    {
+      "id": "19",
+      "title": "Death Stranding",
+      "genre": "Action",
+      "platform": "PlayStation 4, PC",
+      "rating": 9,
+      "image": "https://i.pinimg.com/236x/67/5c/c1/675cc13444620348190ed32ec17a4418.jpg",
+      "description": "Create your dream island getaway in this charming life simulation game. Customize your home, interact with adorable animal villagers, and engage in various activities like fishing and gardening. Enjoy a relaxing experience that evolves with the seasons and special events.",
+      "isFavorite": false
+    },
+    {
+      "id": "20",
+      "title": "Death Stranding",
+      "genre": "War",
+      "platform": "PlayStation 4, PC",
+      "rating": 9,
+      "image": "https://i.pinimg.com/236x/92/f5/ea/92f5ea6752e18c75a4482ce01612b243.jpg",
+      "description": "Create your dream island getaway in this charming life simulation game. Customize your home, interact with adorable animal villagers, and engage in various activities like fishing and gardening. Enjoy a relaxing experience that evolves with the seasons and special events.",
+      "isFavorite": false
+    },
+    {
+      "id": "21",
+      "title": "Need for speed",
+      "genre": "Sport",
+      "platform": "PlayStation 4, PC",
+      "rating": 9,
+      "image": "https://i.pinimg.com/236x/52/ac/4d/52ac4d16e07f8fd6374eb7b01ea5c10c.jpg",
+      "description": "Create your dream island getaway in this charming life simulation game. Customize your home, interact with adorable animal villagers, and engage in various activities like fishing and gardening. Enjoy a relaxing experience that evolves with the seasons and special events.",
+      "isFavorite": false
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "categoryName": "Action",
+      "categoryImage": "https://i.pinimg.com/236x/f1/1a/18/f11a18ac5969b25ff486c629442e34d6.jpg"
+    },
+    {
+      "id": "2",
+      "categoryName": "Adventure",
+      "categoryImage": "https://i.pinimg.com/236x/f9/4c/58/f94c5898fcc5227a6b969b303bf8a1b6.jpg"
+    },
+    {
+      "id": "3",
+      "categoryName": "Sport",
+      "categoryImage": "https://i.pinimg.com/236x/9c/f9/a1/9cf9a11e1fcb5a823b33615fb6061e82.jpg"
+    },
+    {
+      "id": "4",
+      "categoryName": "Kids",
+      "categoryImage": "https://i.pinimg.com/236x/59/2f/1e/592f1e58d53e57a9600f37af4cfdb0c8.jpg"
+    },
+    {
+      "id": "5",
+      "categoryName": "War",
+      "categoryImage": "https://i.pinimg.com/236x/e2/6c/e6/e26ce60b3d1981afd2ab19c88a5b70c2.jpg"
+    }
+  ]
+}
